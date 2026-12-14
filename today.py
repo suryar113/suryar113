@@ -41,7 +41,7 @@ INFO = [
     ("Hobbies.Hardware", "Cars"),
     None,
     "- Contact",
-    ("Website", "me.skience.io"),
+    ("Website", "suryar.dev"),
     ("GitHub", "github.com/" + USER_NAME),
     ("Email", "surya.raghvan@gmail.com"),
     ("LinkedIn", "suryaraghavan"),
